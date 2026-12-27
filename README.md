@@ -86,13 +86,7 @@ pytest -v && python src/pipeline.py --budget-cr 45 --equity-weight 0.25
 
 ---
 
-## Recommended 4-Week Execution Roadmap
 
-| Timeline | Milestone & Deliverable | Packaging Checklist |
-| :--- | :--- | :--- |
-| **Weeks 1–2** | Project 01 (Supply Chain): SQL audit → Prophet forecast → EOQ / Safety Stock → OR-Tools routing | Clean `/src` modules, unit tests, As-Is vs. To-Be summary table |
-| **Week 3** | Project 02 (Dynamic Pricing): Log-Log elasticity → SLSQP optimizer → Streamlit simulator | Live Streamlit link embedded in `README.md` |
-| **Week 4** | Project 03 (Climate Resilience): LightGBM hazard map → 10k Monte Carlo → PuLP CapEx ILP | 5-slide McKinsey/BCG-style Executive Deck PDF |
 
 ---
 

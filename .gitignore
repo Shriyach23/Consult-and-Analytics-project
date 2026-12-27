@@ -1,0 +1,16 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Raw external datasets (download via Kaggle CLI; never commit >50MB CSVs)
+projects/*/data/raw/*.csv
+projects/*/data/raw/*.parquet
+!projects/*/data/raw/.gitkeep
+
+# OS & editor files
+.DS_Store
+.vscode/
+.env
